@@ -1,0 +1,865 @@
+description,category,split
+canteen lunch,Food,train
+morning chai,Food,train
+pizza delivery,Food,train
+coffee with friends,Food,train
+veg thali,Food,train
+dosa breakfast,Food,train
+hostel mess fees,Food,train
+dinner at dhaba,Food,train
+street momos,Food,train
+milk and bread,Food,train
+fruit juice,Food,train
+grocery shopping,Food,train
+vegetables,Food,train
+zomato order,Food,train
+swiggy biryani,Food,train
+ice cream,Food,train
+evening snacks,Food,train
+burger and fries,Food,train
+maggi noodles,Food,train
+sandwich,Food,train
+samosa,Food,train
+tea and biscuits,Food,train
+rice and dal,Food,train
+chocolate cake,Food,train
+water bottle,Food,train
+eggs and toast,Food,train
+bakery bun,Food,train
+idli vada,Food,train
+pasta,Food,train
+cafe meal,Food,train
+groceries,Food,train
+food,Food,train
+eat,Food,train
+eating out,Food,train
+restaurant lunch,Food,train
+lunch break,Food,train
+dining out,Food,train
+pizza slice,Food,train
+snack,Food,train
+brunch,Food,train
+breakfast meal,Food,train
+burger,Food,train
+khana,Food,train
+tiffin,Food,train
+paratha,Food,train
+restaurant dinner,Food,train
+cafe coffee,Food,train
+salad,Food,train
+chicken curry,Food,train
+food delivery,Food,train
+drinks,Food,train
+drink,Food,train
+beverage,Food,train
+beverages,Food,train
+soft drink,Food,train
+soft drinks,Food,train
+cold drink,Food,train
+cold drinks,Food,train
+colddrink,Food,train
+cola,Food,train
+coke,Food,train
+pepsi,Food,train
+sprite,Food,train
+soda,Food,train
+energy drink,Food,train
+lassi,Food,train
+nimbu pani,Food,train
+chai,Food,train
+masala chai,Food,train
+chai nashta,Food,train
+chai biscuit,Food,train
+samosa pav,Food,train
+coffee shop,Food,train
+cofee,Food,train
+coffie,Food,train
+chay,Food,train
+nashta,Food,train
+nasta,Food,train
+khaana,Food,train
+khana khaya,Food,train
+khaane ka kharcha,Food,train
+dining,Food,train
+eating outside,Food,train
+vada pav,Food,train
+dine in,Food,train
+restaurant,Food,train
+resturant,Food,train
+snaks,Food,train
+break fast,Food,train
+canteen food,Food,train
+mess lunch,Food,train
+juice stall,Food,train
+mineral water,Food,train
+drinking water,Food,train
+sabzi,Food,train
+doodh,Food,train
+kirana,Food,train
+ration,Food,train
+icecream,Food,train
+chocolate,Food,train
+lunch at cafe,Food,test
+night mess dinner,Food,test
+filter coffee,Food,test
+weekly vegetables,Food,test
+paneer roll,Food,test
+fruit bowl,Food,test
+canteen samosa,Food,test
+pizza party,Food,test
+metro recharge,Travel,train
+college bus pass,Travel,train
+auto rickshaw,Travel,train
+uber ride,Travel,train
+train ticket,Travel,train
+ola cab,Travel,train
+petrol for bike,Travel,train
+rapido ride,Travel,train
+parking fee,Travel,train
+taxi fare,Travel,train
+local train,Travel,train
+bus ticket,Travel,train
+flight booking,Travel,train
+toll payment,Travel,train
+diesel,Travel,train
+cycle rental,Travel,train
+airport cab,Travel,train
+scooter fuel,Travel,train
+auto fare,Travel,train
+metro card,Travel,train
+railway reservation,Travel,train
+shared rickshaw,Travel,train
+bike taxi,Travel,train
+public transport,Travel,train
+shuttle pass,Travel,train
+station ticket,Travel,train
+redbus booking,Travel,train
+cng refill,Travel,train
+trip by bus,Travel,train
+uber to campus,Travel,train
+rail pass,Travel,train
+travel,Travel,train
+travelling,Travel,train
+transportation,Travel,train
+commute,Travel,train
+metro pass,Travel,train
+bus fare,Travel,train
+rickshaw ride,Travel,train
+car fuel,Travel,train
+airline ticket,Travel,train
+toll tax,Travel,train
+rail journey,Travel,train
+cab ride,Travel,train
+train pass,Travel,train
+daily commute,Travel,train
+auto ride,Travel,train
+city bus,Travel,train
+local travel,Travel,train
+travel expenses,Travel,train
+scooty petrol,Travel,train
+bike ride,Travel,train
+gaadi ka petrol,Travel,train
+bus ka kiraya,Travel,train
+auto ka bhada,Travel,train
+riksha,Travel,train
+rikshaw,Travel,train
+ricksha,Travel,train
+autorickshaw,Travel,train
+autorikshaw,Travel,train
+e rickshaw,Travel,train
+tuk tuk,Travel,train
+bus stop,Travel,train
+tempo fare,Travel,train
+local bus,Travel,train
+city metro,Travel,train
+metro ticket,Travel,train
+metro fare,Travel,train
+cab booking,Travel,train
+taxi ride,Travel,train
+rapido bike,Travel,train
+ola auto,Travel,train
+uber auto,Travel,train
+uber fare,Travel,train
+train journey,Travel,train
+sleeper ticket,Travel,train
+irctc,Travel,train
+train reservation,Travel,train
+railway ticket,Travel,train
+rail ka kiraya,Travel,train
+safar,Travel,train
+yatra,Travel,train
+daily transport,Travel,train
+scooter rental,Travel,train
+scooty fuel,Travel,train
+bike service,Travel,train
+petrol pump,Travel,train
+gaadi service,Travel,train
+diesel fuel,Travel,train
+park and ride,Travel,train
+parking charges,Travel,train
+fastag,Travel,train
+toll plaza,Travel,train
+highway toll,Travel,train
+airfare,Travel,train
+air ticket,Travel,train
+airport shuttle,Travel,train
+flight tickets,Travel,train
+tour travel,Travel,train
+trip tickets,Travel,train
+transport charges,Travel,train
+morning metro,Travel,test
+auto to hostel,Travel,test
+petrol refill,Travel,test
+ola to station,Travel,test
+bus to market,Travel,test
+train fare,Travel,test
+cab to college,Travel,test
+ferry,Travel,test
+exam fees,Study,train
+notebook,Study,train
+textbook,Study,train
+photocopy notes,Study,train
+online course,Study,train
+pens and pencils,Study,train
+lab manual,Study,train
+tuition payment,Study,train
+printing assignment,Study,train
+library fine,Study,train
+college books,Study,train
+stationery shop,Study,train
+project supplies,Study,train
+semester fees,Study,train
+udemy course,Study,train
+reference book,Study,train
+calculator,Study,train
+highlighter,Study,train
+study material,Study,train
+coaching classes,Study,train
+printout,Study,train
+xerox copies,Study,train
+workshop registration,Study,train
+journal binding,Study,train
+python course,Study,train
+school bag,Study,train
+geometry box,Study,train
+ruled paper,Study,train
+pencil case,Study,train
+ncert guide,Study,train
+pen,Study,train
+study,Study,train
+education,Study,train
+college fees,Study,train
+school fees,Study,train
+online learning,Study,train
+exam prep,Study,train
+study books,Study,train
+library card,Study,train
+stationery,Study,train
+photocopies,Study,train
+course material,Study,train
+training fees,Study,train
+lab supplies,Study,train
+assignment printing,Study,train
+tablet for study,Study,train
+notepad,Study,train
+class notes,Study,train
+school tuition,Study,train
+college admission,Study,train
+padhai,Study,train
+padai,Study,train
+kitab,Study,train
+kitaab,Study,train
+kitabein,Study,train
+kitaben,Study,train
+copy pen,Study,train
+college ki fees,Study,train
+college ki kitab,Study,train
+school ki fees,Study,train
+college fee,Study,train
+course fee,Study,train
+tution,Study,train
+tuition fees,Study,train
+coaching fee,Study,train
+tution class,Study,train
+library dues,Study,train
+examination fee,Study,train
+exam form,Study,train
+practical exam fee,Study,train
+semester fee,Study,train
+admission form,Study,train
+stationary,Study,train
+study supplies,Study,train
+printouts,Study,train
+printing notes,Study,train
+xerox,Study,train
+photostat,Study,train
+photocopy,Study,train
+notebooks,Study,train
+textbooks,Study,train
+bookstore,Study,train
+study guide,Study,train
+notebook paper,Study,train
+eraser,Study,train
+sharpener,Study,train
+marker,Study,train
+school uniform,Study,train
+school project,Study,train
+science lab,Study,train
+practical file,Study,train
+drawing sheets,Study,train
+project file,Study,train
+binding,Study,train
+books,Study,train
+coursera,Study,train
+online classes,Study,train
+certificate course,Study,train
+competitive exam,Study,train
+classes,Study,train
+physics textbook,Study,test
+lab notes,Study,test
+notebook and pen,Study,test
+exam registration,Study,test
+college tuition,Study,test
+library books,Study,test
+assignment printout,Study,test
+sketchpad,Study,test
+monthly rent,Bills,train
+hostel room rent,Bills,train
+phone recharge,Bills,train
+wifi bill,Bills,train
+electricity payment,Bills,train
+mobile data pack,Bills,train
+water bill,Bills,train
+gas cylinder,Bills,train
+jio recharge,Bills,train
+airtel plan,Bills,train
+internet bill,Bills,train
+broadband payment,Bills,train
+maintenance charges,Bills,train
+laundry service,Bills,train
+flat rent,Bills,train
+power bill,Bills,train
+sim recharge,Bills,train
+postpaid mobile,Bills,train
+room deposit,Bills,train
+plumbing repairs,Bills,train
+electrician,Bills,train
+house cleaning,Bills,train
+maid salary,Bills,train
+cooking gas,Bills,train
+prepaid plan,Bills,train
+mess electricity,Bills,train
+household bills,Bills,train
+utility bill,Bills,train
+phone repair,Bills,train
+data topup,Bills,train
+wi fi payment,Bills,train
+bills,Bills,train
+utilities,Bills,train
+wifi,Bills,train
+rent,Bills,train
+phone bill,Bills,train
+electric bill,Bills,train
+water charges,Bills,train
+gas bill,Bills,train
+internet plan,Bills,train
+maintenance,Bills,train
+monthly emi,Bills,train
+rental deposit,Bills,train
+electricity dues,Bills,train
+postpaid bill,Bills,train
+sim card,Bills,train
+cable bill,Bills,train
+home repairs,Bills,train
+power charges,Bills,train
+dth recharge,Bills,train
+bijli ka bill,Bills,train
+bijlee bill,Bills,train
+pani ka bill,Bills,train
+paani bill,Bills,train
+ghar ka kiraya,Bills,train
+makaan kiraya,Bills,train
+room ka rent,Bills,train
+hostel rent,Bills,train
+hostel fee,Bills,train
+pg rent,Bills,train
+pg charges,Bills,train
+room charges,Bills,train
+society maintenance,Bills,train
+house rent,Bills,train
+broadband bill,Bills,train
+internet recharge,Bills,train
+net pack,Bills,train
+mobile pack,Bills,train
+phone topup,Bills,train
+mobile top up,Bills,train
+recharge pack,Bills,train
+rechage,Bills,train
+recharg,Bills,train
+recharj,Bills,train
+sim renewal,Bills,train
+jio pack,Bills,train
+airtel recharge,Bills,train
+bsnl recharge,Bills,train
+vi recharge,Bills,train
+fiber broadband,Bills,train
+broadband renewal,Bills,train
+cylinder booking,Bills,train
+lpg cylinder,Bills,train
+electricity meter,Bills,train
+light bill,Bills,train
+water supply,Bills,train
+piped gas,Bills,train
+electricity recharge,Bills,train
+cable tv,Bills,train
+dish tv,Bills,train
+laundry,Bills,train
+dry cleaning,Bills,train
+kapde dhulai,Bills,train
+washing charges,Bills,train
+housekeeping,Bills,train
+cleaning supplies,Bills,train
+detergent,Bills,train
+flat maintenance,Bills,train
+rent payment,Bills,train
+utility payment,Bills,train
+apartment rent,Bills,test
+monthly wifi,Bills,test
+mobile recharge,Bills,test
+electricity charges,Bills,test
+laundry bill,Bills,test
+airtel data,Bills,test
+gas refill,Bills,test
+plumber,Bills,test
+movie night,Fun,train
+netflix subscription,Fun,train
+spotify premium,Fun,train
+cinema tickets,Fun,train
+concert entry,Fun,train
+bowling,Fun,train
+gaming credits,Fun,train
+birthday party,Fun,train
+cricket match,Fun,train
+prime video,Fun,train
+hotstar plan,Fun,train
+music festival,Fun,train
+weekend outing,Fun,train
+arcade games,Fun,train
+amusement park,Fun,train
+theatre show,Fun,train
+youtube premium,Fun,train
+steam game,Fun,train
+badminton court,Fun,train
+football turf,Fun,train
+comedy show,Fun,train
+museum entry,Fun,train
+picnic,Fun,train
+dancing class,Fun,train
+guitar lessons,Fun,train
+video games,Fun,train
+karaoke,Fun,train
+chess club,Fun,train
+pool table,Fun,train
+film tickets,Fun,train
+club membership,Fun,train
+fun,Fun,train
+entertainment,Fun,train
+sports,Fun,train
+movie,Fun,train
+streaming subscription,Fun,train
+game pass,Fun,train
+music,Fun,train
+movies,Fun,train
+cinema,Fun,train
+leisure,Fun,train
+outing,Fun,train
+video game,Fun,train
+hobbies,Fun,train
+theme park,Fun,train
+standup show,Fun,train
+football match,Fun,train
+online gaming,Fun,train
+playstation,Fun,train
+weekend party,Fun,train
+maza,Fun,train
+masti,Fun,train
+ghoomna,Fun,train
+ghumna,Fun,train
+doston ke saath party,Fun,train
+film dekhna,Fun,train
+picture hall,Fun,train
+pvr,Fun,train
+inox,Fun,train
+bookmyshow,Fun,train
+film screening,Fun,train
+movie ticket,Fun,train
+popcorn and film,Fun,train
+moovie,Fun,train
+moviee,Fun,train
+film show,Fun,train
+theater,Fun,train
+theatre tickets,Fun,train
+cinema hall,Fun,train
+live music,Fun,train
+gig,Fun,train
+festival pass,Fun,train
+music concert,Fun,train
+stand up comedy,Fun,train
+dance show,Fun,train
+college fest,Fun,train
+fest entry,Fun,train
+amusement rides,Fun,train
+zoo entry,Fun,train
+trekking,Fun,train
+outing with friends,Fun,train
+party,Fun,train
+night out,Fun,train
+birthday celebration,Fun,train
+streaming,Fun,train
+netflix,Fun,train
+ott,Fun,train
+youtube music,Fun,train
+disney plus,Fun,train
+jiohotstar,Fun,train
+prime membership,Fun,train
+spotify,Fun,train
+gaming,Fun,train
+games,Fun,train
+game purchase,Fun,train
+bgmi,Fun,train
+play station,Fun,train
+snooker,Fun,train
+badminton,Fun,train
+cricket bat,Fun,train
+movie tickets,Fun,test
+live concert,Fun,test
+spotify subscription,Fun,test
+weekend bowling,Fun,test
+cricket tickets,Fun,test
+gaming night,Fun,test
+comedy club,Fun,test
+carnival,Fun,test
+new shoes,Shopping,train
+cotton shirt,Shopping,train
+amazon order,Shopping,train
+flipkart purchase,Shopping,train
+earphones,Shopping,train
+jeans,Shopping,train
+t shirt,Shopping,train
+backpack,Shopping,train
+birthday gift,Shopping,train
+phone cover,Shopping,train
+usb cable,Shopping,train
+charger,Shopping,train
+dress,Shopping,train
+watch,Shopping,train
+sneakers,Shopping,train
+jacket,Shopping,train
+myntra order,Shopping,train
+wallet,Shopping,train
+sunglasses,Shopping,train
+clothes,Shopping,train
+headphones,Shopping,train
+mouse pad,Shopping,train
+keyboard,Shopping,train
+sandals,Shopping,train
+towel,Shopping,train
+shopping,Shopping,train
+clothing,Shopping,train
+cloths,Shopping,train
+clothes shopping,Shopping,train
+fashion,Shopping,train
+apparel,Shopping,train
+tshirt,Shopping,train
+pants,Shopping,train
+trousers,Shopping,train
+kurta,Shopping,train
+saree,Shopping,train
+outfit,Shopping,train
+hoodie,Shopping,train
+accessories,Shopping,train
+footwear,Shopping,train
+electronics,Shopping,train
+laptop charger,Shopping,train
+socks,Shopping,train
+shopping mall,Shopping,train
+kapde,Shopping,train
+kapda,Shopping,train
+kapda kharida,Shopping,train
+kapde kharide,Shopping,train
+kapday,Shopping,train
+kapre,Shopping,train
+kaprey,Shopping,train
+kapdo ki shopping,Shopping,train
+jute,Shopping,train
+joote,Shopping,train
+chappal,Shopping,train
+chappals,Shopping,train
+slippers,Shopping,train
+sandal,Shopping,train
+joota,Shopping,train
+cloaths,Shopping,train
+clothers,Shopping,train
+clothes purchase,Shopping,train
+cloth shopping,Shopping,train
+shirts,Shopping,train
+tee,Shopping,train
+denim,Shopping,train
+shorts,Shopping,train
+trouser,Shopping,train
+skirt,Shopping,train
+kurti,Shopping,train
+dupatta,Shopping,train
+kurtas,Shopping,train
+suit,Shopping,train
+sweater,Shopping,train
+sweatshirt,Shopping,train
+blazer,Shopping,train
+belt,Shopping,train
+cap,Shopping,train
+handbag,Shopping,train
+bag,Shopping,train
+purse,Shopping,train
+jewellery,Shopping,train
+earrings,Shopping,train
+new phone,Shopping,train
+smartphone,Shopping,train
+laptop,Shopping,train
+tablet computer,Shopping,train
+headset,Shopping,train
+earbuds,Shopping,train
+bluetooth speaker,Shopping,train
+power bank,Shopping,train
+charging cable,Shopping,train
+phone case,Shopping,train
+adapter,Shopping,train
+meesho,Shopping,train
+ajio,Shopping,train
+amazon shopping,Shopping,train
+flipkart shopping,Shopping,train
+online shopping,Shopping,train
+mall purchase,Shopping,train
+running shoes,Shopping,test
+new jeans,Shopping,test
+gift for friend,Shopping,test
+mobile charger,Shopping,test
+amazon delivery,Shopping,test
+cotton dress,Shopping,test
+shampoo and soap,Shopping,test
+umbrella,Shopping,test
+health,Health,train
+healthcare,Health,train
+hospital,Health,train
+doctor,Health,train
+medicine,Health,train
+medicines,Health,train
+medical,Health,train
+medical store,Health,train
+medical shop,Health,train
+pharmacy,Health,train
+chemist,Health,train
+dawai,Health,train
+dava,Health,train
+dawa,Health,train
+davaai,Health,train
+dawaa,Health,train
+dawaiyan,Health,train
+dawai kharidi,Health,train
+dawai ke paise,Health,train
+doctor ki fees,Health,train
+doctor fees,Health,train
+doctor consultation,Health,train
+doctor visit,Health,train
+hospital bill,Health,train
+hospital fees,Health,train
+clinic,Health,train
+clinic visit,Health,train
+health checkup,Health,train
+health check,Health,train
+full body checkup,Health,train
+dental checkup,Health,train
+dentist,Health,train
+dental care,Health,train
+tooth filling,Health,train
+eye checkup,Health,train
+eye doctor,Health,train
+prescription glasses,Health,train
+spectacles,Health,train
+contact lenses,Health,train
+eye drops,Health,train
+ear checkup,Health,train
+physician,Health,train
+physiotherapy,Health,train
+nurse,Health,train
+nursing charges,Health,train
+ambulance,Health,train
+emergency treatment,Health,train
+medical consultation,Health,train
+diagnostic centre,Health,train
+lab test,Health,train
+blood test,Health,train
+blood work,Health,train
+health screening,Health,train
+pathology test,Health,train
+xray,Health,train
+x ray,Health,train
+scan,Health,train
+ultrasound,Health,train
+vaccination,Health,train
+vaccine,Health,train
+injection,Health,train
+prescription,Health,train
+pharmacy purchase,Health,train
+medical supplies,Health,train
+first aid,Health,train
+bandages,Health,train
+band aid,Health,train
+thermometer,Health,train
+antiseptic,Health,train
+medical mask,Health,train
+pain relief,Health,train
+fever medicine,Health,train
+cough syrup,Health,train
+cold medicine,Health,train
+vitamins,Health,train
+supplements,Health,train
+health insurance,Health,train
+insurance premium,Health,train
+meds,Health,train
+medicin,Health,train
+medecine,Health,train
+medicene,Health,train
+medcine,Health,train
+docter,Health,train
+daktar,Health,train
+daaktar,Health,train
+ilaj,Health,train
+ilaaj,Health,train
+aspatal,Health,train
+hospital charges,Health,train
+clinic charges,Health,train
+apollo pharmacy,Health,train
+pharmeasy,Health,train
+netmeds,Health,train
+fitness,Health,train
+gym,Health,train
+gym membership,Health,train
+yoga class,Health,train
+mental health,Health,train
+counselling,Health,train
+dentist visit,Health,test
+doctor at campus clinic,Health,test
+blood sample testing,Health,test
+medical insurance renewal,Health,test
+chemist near hostel,Health,test
+dawai for fever,Health,test
+annual eye exam,Health,test
+physio session,Health,test
+shampoo,Personal care,train
+soap,Personal care,train
+haircut,Personal care,train
+skincare products,Personal care,train
+toothpaste,Personal care,train
+perfume,Personal care,train
+personal care,Personal care,train
+personal hygiene,Personal care,train
+personal grooming,Personal care,train
+self care,Personal care,train
+grooming,Personal care,train
+hygiene,Personal care,train
+toiletries,Personal care,train
+bath supplies,Personal care,train
+bath soap,Personal care,train
+body wash,Personal care,train
+bodywash,Personal care,train
+shower gel,Personal care,train
+body scrub,Personal care,train
+bath gel,Personal care,train
+hand wash,Personal care,train
+handwash,Personal care,train
+sanitizer,Personal care,train
+hand sanitizer,Personal care,train
+face wash,Personal care,train
+facewash,Personal care,train
+cleanser,Personal care,train
+scrub,Personal care,train
+face cream,Personal care,train
+moisturizer,Personal care,train
+moisturiser,Personal care,train
+sunscreen,Personal care,train
+sunblock,Personal care,train
+skin care,Personal care,train
+skincare,Personal care,train
+body lotion,Personal care,train
+lotion,Personal care,train
+lip balm,Personal care,train
+cosmetics,Personal care,train
+makeup,Personal care,train
+make up,Personal care,train
+lipstick,Personal care,train
+foundation,Personal care,train
+kajal,Personal care,train
+nail polish,Personal care,train
+nail cutter,Personal care,train
+makeup remover,Personal care,train
+conditioner,Personal care,train
+hair care,Personal care,train
+hair mask,Personal care,train
+hair oil,Personal care,train
+hair serum,Personal care,train
+hair gel,Personal care,train
+hair dye,Personal care,train
+hair colour,Personal care,train
+comb,Personal care,train
+hair brush,Personal care,train
+hair accessories,Personal care,train
+hair cut,Personal care,train
+hair trimming,Personal care,train
+hair style,Personal care,train
+hairstyle,Personal care,train
+salon,Personal care,train
+saloon,Personal care,train
+barber,Personal care,train
+barber shop,Personal care,train
+beauty parlour,Personal care,train
+beauty parlor,Personal care,train
+parlour,Personal care,train
+facial,Personal care,train
+spa,Personal care,train
+manicure,Personal care,train
+pedicure,Personal care,train
+waxing,Personal care,train
+eyebrow threading,Personal care,train
+shave,Personal care,train
+shaving,Personal care,train
+shaving cream,Personal care,train
+razor,Personal care,train
+beard oil,Personal care,train
+beard trim,Personal care,train
+trimmer,Personal care,train
+deodorant,Personal care,train
+deo,Personal care,train
+body spray,Personal care,train
+toothbrush,Personal care,train
+tooth brush,Personal care,train
+tooth paste,Personal care,train
+mouthwash,Personal care,train
+floss,Personal care,train
+sanitary pads,Personal care,train
+period products,Personal care,train
+tampons,Personal care,train
+baal katwaye,Personal care,train
+baal katana,Personal care,train
+baal kaatna,Personal care,train
+sabun,Personal care,train
+tel for hair,Personal care,train
+shampu,Personal care,train
+shampo,Personal care,train
+salon trim,Personal care,test
+new face cleanser,Personal care,test
+barber ka paisa,Personal care,test
+lip balm and lotion,Personal care,test
+hair conditioner,Personal care,test
+monthly hygiene supplies,Personal care,test
+replacement razor,Personal care,test
+beautician appointment,Personal care,test

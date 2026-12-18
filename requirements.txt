@@ -1,0 +1,2 @@
+# Python 3.10 or newer. All imports are from the Python standard library.
+# No third-party packages required.
