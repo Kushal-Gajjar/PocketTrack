@@ -1,0 +1,22 @@
+# Local credentials, backups and generated files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/exports/
+*.local.csv
+*.sqlite
+*.sqlite3
+*.db
