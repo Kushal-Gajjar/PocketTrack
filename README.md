@@ -2,6 +2,8 @@
 
 PocketTrack is a small expense tracker. Add a purchase such as `₹300 for drinks`, and the app suggests a spending category. You can change the category, review your weekly spending, set a budget, and export expenses as a CSV file.
 
+I submitted PocketTrack as my final project for the IBM SkillsBuild × BharatCares 3-Week Winter Training Program 2026.
+
 ## Run the app
 
 1. Install Python 3.10 or newer.
