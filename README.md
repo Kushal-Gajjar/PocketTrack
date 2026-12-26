@@ -1,54 +1,56 @@
 # PocketTrack
 
-PocketTrack is a small expense tracker. Add a purchase such as `₹300 for drinks`, and the app suggests a spending category. You can change the category, review your weekly spending, set a budget, and export expenses as a CSV file.
+**A weekly expense tracker for students that suggests a category as you type.**
 
-I submitted PocketTrack as my final project for the IBM SkillsBuild × BharatCares 3-Week Winter Training Program 2026.
+*How much can I spend each day for the rest of the week?* Enter `₹80 for lunch`, confirm the suggested **Food** category and save. The dashboard updates your remaining budget, daily allowance and spending breakdown.
 
-## Run the app
+I submitted PocketTrack as my final project for the **IBM SkillsBuild × BharatCares 3-Week Winter Training Program 2026**.
 
-1. Install Python 3.10 or newer.
-2. Open a terminal in this project folder.
-3. Run:
+[Project report (PDF)](Project_Report.pdf) · [Source code](app.py) · [Training and test data](expenses.csv)
 
-   ```bash
-   python app.py
-   ```
+![PocketTrack dashboard with a ₹2,500 weekly budget, ₹1,504 spent and a Food suggestion for lunch](docs/dashboard.png)
 
-4. Open [http://127.0.0.1:8765](http://127.0.0.1:8765) in your browser if it does not open automatically.
-5. To stop the app, return to the terminal and press `Ctrl+C`.
+## Try it locally
 
-PocketTrack uses only Python's standard library, so no package installation is needed. The entries you add are saved in this browser on this device. **Try demo** shows sample expenses separately from your own entries; demo entries reset when the page reloads.
+You need **Python 3.10+** and a browser. The app uses only the Python standard library.
 
-## How the category suggestion works
+```bash
+git clone https://github.com/Kushal-Gajjar/PocketTrack.git
+cd PocketTrack
+python app.py
+```
 
-The app uses a simple machine-learning model called **Multinomial Naive Bayes**. It learns which words appear in each category from the training rows in `expenses.csv`, then uses the words in a new description to suggest a category. You can select a category yourself if the suggestion is wrong. The model returns **Other** when it has no useful known words to classify.
+Open [127.0.0.1:8765](http://127.0.0.1:8765/) if the browser doesn’t open automatically. Select **Try demo** to explore nine sample expenses separately from your own records.
 
-The CSV contains expense descriptions, category labels, and a `train` or `test` split. Test rows are kept separate from training so the model can be evaluated on examples it did not learn from.
+**Try the lunch example.** Enter `₹80 for lunch` and select **Add expense**. Food spending rises from ₹520 to ₹600, leaving **₹916** of the ₹2,500 weekly budget. Change the category to see how the breakdown changes while the total stays the same.
 
-To run that evaluation, use:
+Reloading resets the demo. Press `Ctrl+C` in the terminal to stop the server.
+
+## How it works
+
+- **Expense entry.** JavaScript separates the amount from the description. A local Python server receives the description at `/predict` and returns a suggested category. You can override it before or after saving.
+- **Classification.** PocketTrack implements Multinomial Naive Bayes in Python. The classifier normalizes common spelling variants, removes filler words and scores categories using log probabilities and add-one smoothing. If it recognizes no words, it returns **Other**.
+- **Budgeting.** For the current week, the dashboard divides the remaining budget by the days left, including today. You can review past weeks, filter by category and export records to CSV.
+
+## Model evaluation
+
+The [project report](Project_Report.pdf) records **50 correct predictions out of 64 (78.1%)** on the bundled test split.
+
+| Dataset | Training | Test |
+| --- | ---: | ---: |
+| Per category | 100 | 8 |
+| All 8 categories | 800 | 64 |
+
+The 864 examples are synthetic. The test rows were excluded from training but reused during development, so the score is a development benchmark. Accuracy on real student purchases is unknown.
+
+To reproduce the evaluation and see the misclassified descriptions, run this command from the project folder.
 
 ```bash
 python app.py --evaluate
 ```
 
-The command prints how many test examples were classified correctly and the accuracy. Results depend on the examples in the dataset; a suggestion may be wrong, so check it before saving.
+## Data and privacy
 
-## Main features
+The server listens on `127.0.0.1`. Personal expenses and budget settings stay in the current browser’s local storage. Clearing site data removes them. Export a CSV first if you want to keep a copy of your expenses.
 
-- Add expenses using an amount and a short description.
-- Get an automatic category suggestion or choose one manually.
-- View weekly totals, budget progress, daily allowance, and spending by category.
-- Edit or delete an expense and filter expenses by category.
-- Export expense records to CSV.
-
-## Project files
-
-- `app.py` — web app, expense form, dashboard, and classifier.
-- `expenses.csv` — labeled examples used to train and evaluate the classifier.
-- `requirements.txt` — notes that Python 3.10+ is required and there are no extra packages.
-- `Project_Report.pdf` — project report and screenshots.
-
-## Privacy note
-
-The app runs on your computer at `127.0.0.1`. Your personal expense entries are stored in your browser on that device. Do not use **Clear site data** in the browser unless you are okay with removing those saved entries.
-
+The bundled `expenses.csv` contains labeled examples for the classifier. Your personal entries stay separate from that dataset.
